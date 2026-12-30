@@ -1,0 +1,14 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.title {
+    position:flex;
+    justify-content:center;
+    margin-left: 50%;
+    text-align: center;
+
+}
